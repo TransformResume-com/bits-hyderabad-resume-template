@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/bits-hyderabad-resume-template?ref=github)
 
-![BITS Hyderabad Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2521e-aed1-70d9-813e-e6e8a53ae895/1796766180291.webp)
+![BITS Hyderabad Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2521e-aed1-70d9-813e-e6e8a53ae895/1796766180291.webp)
 
 [Download the sample PDF](bits-hyderabad-resume-template.pdf)
 
